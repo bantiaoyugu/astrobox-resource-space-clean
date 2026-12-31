@@ -20,65 +20,68 @@
   "downloads": {
     "xmb10": {
       "version": "1.0.4",
-      "versionCode": 5,
       "file_name": "downloads/space_clean-1.0.4-band10.canopus",
-      "canopus": {
-        "abi": 2,
-        "targets": [
-          "xiaomi-band-10-3.1.28",
-          "xiaomi-band-10-3.1.33"
-        ]
-      },
+      "versionCode": 5,
       "updatelogs": [
         {
           "version": "1.0.4",
           "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
         }
       ],
-      "display_name": "小米手环 10"
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     },
     "xmb10nfc": {
       "version": "1.0.4",
-      "versionCode": 5,
       "file_name": "downloads/space_clean-1.0.4-band10.canopus",
-      "canopus": {
-        "abi": 2,
-        "targets": [
-          "xiaomi-band-10-3.1.28",
-          "xiaomi-band-10-3.1.33"
-        ]
-      },
+      "versionCode": 5,
       "updatelogs": [
         {
           "version": "1.0.4",
           "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
         }
       ],
-      "display_name": "小米手环 10 NFC"
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     },
     "xmb10p": {
       "version": "1.0.4",
-      "versionCode": 5,
       "file_name": "downloads/space_clean-1.0.4-band10pro.canopus",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
           "xiaomi-band-10-pro-3.101.036",
           "xiaomi-band-10-pro-3.101.043"
         ]
-      },
-      "updatelogs": [
-        {
-          "version": "1.0.4",
-          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
-        }
-      ],
-      "display_name": "小米手环 10 Pro"
+      }
     },
     "xmb11": {
       "version": "1.0.4",
-      "versionCode": 5,
       "file_name": "downloads/space_clean-1.0.4-band11.canopus",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -89,19 +92,18 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
-      "updatelogs": [
-        {
-          "version": "1.0.4",
-          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
-        }
-      ],
-      "display_name": "小米手环 11"
+      }
     },
     "xmb11nfc": {
       "version": "1.0.4",
-      "versionCode": 5,
       "file_name": "downloads/space_clean-1.0.4-band11.canopus",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -112,35 +114,30 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
+      }
+    },
+    "xmb9p": {
+      "version": "1.0.4",
+      "file_name": "downloads/space_clean-1.0.4-band9pro.canopus",
+      "versionCode": 5,
       "updatelogs": [
         {
           "version": "1.0.4",
           "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
         }
       ],
-      "display_name": "小米手环 11 NFC"
-    },
-    "xmb9p": {
-      "version": "1.0.4",
-      "versionCode": 5,
-      "file_name": "downloads/space_clean-1.0.4-band9pro.canopus",
       "canopus": {
         "abi": 2,
         "targets": [
           "xiaomi-band-9-pro-3.1.190"
         ]
-      },
-      "updatelogs": [
-        {
-          "version": "1.0.4",
-          "content": "首发上架 1.0.4：适配 13 个固件目标中的对应机型固件，17 项深度清理，新增安装解压残留清理、底部开发者署名与设置页。"
-        }
-      ],
-      "display_name": "小米手环 9 Pro"
+      }
     }
   },
   "ext": {
+    "canopusManager": {
+      "minVersion": "2.1.0"
+    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
@@ -149,9 +146,6 @@
           "id": "canopus_manager"
         }
       ]
-    },
-    "canopusManager": {
-      "minVersion": "2.1.1"
     }
   }
 }
