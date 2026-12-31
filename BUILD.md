@@ -26,3 +26,13 @@ export CANOPUS_ROOT=/path/to/canopus
 - 对 11 个自定义 loader 目标（走 `ctx->services->module_register`），复用官方 `canopus_ctor.c` 预编译对象 `tools/canopus_ctor_179.o`（仅重定位到模块自身 descriptor/stop 符号，无固件绝对地址，各 target 通用）；
 - 对 2 个 stock-modlib 目标（Band 10 Pro `3.101.036` / `3.101.043`），返回空 ARM 对象 `tools/empty_arm.o`，其注册改由 Rust `build.rs` + `src/lib.rs` 内按目标编译期嵌入官方参数的身份守卫 + CMR1 `/dev/canopus` 40 字节帧构造器（写入 `.init_array`，析构写入 `.fini_array`）完成。
 若审核环境装有 clang 而直接编译官方 `sdk/rust/c_shim/canopus_ctor.c`，两条路径生成的入口语义完全等价。
+
+## 官方商店上架包的分组打包（重要）
+官方商店映射 6 个机型（`xmb9p`、`xmb10`、`xmb10nfc`、`xmb10p`、`xmb11`、`xmb11nfc`），为保证每个下载条目的 `canopus.targets` 与其包内 `manifest.json` 的 targets 完全一致，商店包按机型族拆分为 4 个独立 `.canopus`：
+
+1. 先执行上面的 `./scripts/build.sh`（构建并验证全部 13 个 target 到 `build/<target_id>/`）。
+2. 再执行 `./tools/package_store_groups.sh`：脚本将上述 6 机型对应的 11 个 target 产物复制到 4 个独立临时暂存目录（仅改写各临时目录副本 `Canopus.toml` 的 `targets.include`），分别调用官方 `canopus package` 与 `canopus package verify`，输出到 `dist/store/`：
+   - `space_clean-1.0.4-band9pro.canopus`（1 target：`xiaomi-band-9-pro-3.1.190`）→ `xmb9p`
+   - `space_clean-1.0.4-band10.canopus`（2 targets：`3.1.28`/`3.1.33`）→ `xmb10`、`xmb10nfc`
+   - `space_clean-1.0.4-band10pro.canopus`（2 targets：`3.101.036`/`3.101.043`）→ `xmb10p`
+   - `space_clean-1.0.4-band11.canopus`（6 targets：`4.100.139/155/179/188/211/230`）→ `xmb11`、`xmb11nfc`
