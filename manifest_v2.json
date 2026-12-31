@@ -20,7 +20,7 @@
   "downloads": {
     "xmb10": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环10.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band10.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -34,12 +34,11 @@
           "xiaomi-band-10-3.1.28",
           "xiaomi-band-10-3.1.33"
         ]
-      },
-      "display_name": "小米手环 10"
+      }
     },
     "xmb10nfc": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环10-NFC.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band10.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -53,12 +52,11 @@
           "xiaomi-band-10-3.1.28",
           "xiaomi-band-10-3.1.33"
         ]
-      },
-      "display_name": "小米手环 10 NFC"
+      }
     },
     "xmb10p": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环10Pro.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band10pro.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -72,12 +70,11 @@
           "xiaomi-band-10-pro-3.101.036",
           "xiaomi-band-10-pro-3.101.043"
         ]
-      },
-      "display_name": "小米手环 10 Pro"
+      }
     },
     "xmb11": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环11.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band11.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -95,12 +92,11 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
-      "display_name": "小米手环 11"
+      }
     },
     "xmb11nfc": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环11-NFC.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band11.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -118,12 +114,11 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
-      "display_name": "小米手环 11 NFC"
+      }
     },
     "xmb9p": {
       "version": "1.0.4",
-      "file_name": "downloads/小米手环9Pro.canopus",
+      "file_name": "downloads/space_clean-1.0.4-band9pro.canopus",
       "versionCode": 5,
       "updatelogs": [
         {
@@ -136,14 +131,10 @@
         "targets": [
           "xiaomi-band-9-pro-3.1.190"
         ]
-      },
-      "display_name": "小米手环 9 Pro"
+      }
     }
   },
   "ext": {
-    "canopusManager": {
-      "minVersion": "2.1.0"
-    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
