@@ -3,7 +3,7 @@
     "id": "space_clean",
     "restype": "canopus",
     "name": "空间清理",
-    "description": "空间清理是一款 Canopus 原生空间清理模块（绑定 Canopus 模块管理器表盘），面向卸载快应用或表盘后空间没有回来的场景，清理缓存、安装中断残留与诊断日志。\n\n【核心功能】\n· 独立「重新扫描」按钮 + 分片扫描边扫边显示，清理前可先看各项大小\n· 4 组分类勾选：缓存与暂存 / 系统垃圾 / 日志专清（原生与系统运行、诊断、崩溃、蓝牙抓包日志）/ 数据库备份\n· 数据库与备份类高风险项默认关闭防误删；只清勾选组，目录根保留不删已装应用数据\n· 逐项标明「不存在/受限/大小」状态，显示成功/失败统计，释放不足1KB按真实字节显示\n· 19 项路径含逐应用缓存与安装中断解压残留清理，绝不触碰 Canopus 自身目录\n\n【适配设备与固件版本（需精确匹配，其他版本会被 Canopus 拒载）】\n· 小米手环 9 Pro：固件 3.1.190\n· 小米手环 10 / 10 NFC：固件 3.1.28、3.1.33\n· 小米手环 10 Pro：固件 3.101.036、3.101.043\n· 小米手环 11 / 11 NFC：固件 4.100.139、4.100.155、4.100.179、4.100.188、4.100.211、4.100.230\n\n【安装与使用前提】\n· 本资源为 Canopus 模块，下载时绑定安装表盘「Canopus 模块管理器」（canopus_manager，要求版本 ≥ 2.1.1）\n· 使用前请先在对应固件上安装并激活 Canopus 模块管理器；每次手环重启后需按管理器说明重新激活\n· 请勿开启闪存固化启动；当前版本 V1.0.7",
+    "description": "空间清理是一款 Canopus 原生空间清理模块（绑定 Canopus 模块管理器表盘），面向卸载快应用或表盘后空间没有回来的场景，清理缓存、安装中断残留与诊断日志。\n\n【核心功能】\n· 独立「重新扫描」按钮 + 分片扫描边扫边显示，清理前可先看各项大小\n· 4 组分类勾选：缓存与暂存 / 系统垃圾 / 日志专清（原生与系统运行、诊断、崩溃、蓝牙抓包日志）/ 数据库备份\n· 数据库与备份类高风险项默认关闭防误删；只清勾选组，目录根保留不删已装应用数据\n· 逐项标明「不存在/受限/大小」状态，显示成功/失败统计，释放不足1KB按真实字节显示\n· 21 项清理项含逐应用缓存、tmp 临时文件与离线日志清理，绝不触碰 Canopus 自身目录\n\n【适配设备与固件版本（需精确匹配，其他版本会被 Canopus 拒载）】\n· 小米手环 9 Pro：固件 3.1.190\n· 小米手环 10 / 10 NFC：固件 3.1.28、3.1.33\n· 小米手环 10 Pro：固件 3.101.036、3.101.043\n· 小米手环 11 / 11 NFC：固件 4.100.139、4.100.155、4.100.179、4.100.188、4.100.211、4.100.230\n\n【安装与使用前提】\n· 本资源为 Canopus 模块，下载时绑定安装表盘「Canopus 模块管理器」（canopus_manager，要求版本 ≥ 2.1.1）\n· 使用前请先在对应固件上安装并激活 Canopus 模块管理器；每次手环重启后需按管理器说明重新激活\n· 请勿开启闪存固化启动；当前版本 V1.1.2",
     "preview": [
       "media/preview-01.png"
     ],
@@ -19,10 +19,14 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环10-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/sc112-band10.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -46,14 +50,17 @@
           "xiaomi-band-10-3.1.28",
           "xiaomi-band-10-3.1.33"
         ]
-      },
-      "display_name": "小米手环 10"
+      }
     },
     "xmb10nfc": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环10-NFC-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/sc112-band10.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -77,14 +84,17 @@
           "xiaomi-band-10-3.1.28",
           "xiaomi-band-10-3.1.33"
         ]
-      },
-      "display_name": "小米手环 10 NFC"
+      }
     },
     "xmb10p": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环10Pro-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/space_clean-1.1.2-band10pro.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -108,14 +118,17 @@
           "xiaomi-band-10-pro-3.101.036",
           "xiaomi-band-10-pro-3.101.043"
         ]
-      },
-      "display_name": "小米手环 10 Pro"
+      }
     },
     "xmb11": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环11-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/sc112-band11.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -143,14 +156,17 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
-      "display_name": "小米手环 11"
+      }
     },
     "xmb11nfc": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环11-NFC-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/sc112-band11.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -178,14 +194,17 @@
           "xiaomi-band-11-4.100.211",
           "xiaomi-band-11-4.100.230"
         ]
-      },
-      "display_name": "小米手环 11 NFC"
+      }
     },
     "xmb9p": {
-      "version": "1.0.7",
-      "file_name": "downloads/小米手环9Pro-1.0.7.canopus",
-      "versionCode": 8,
+      "version": "1.1.2",
+      "file_name": "downloads/sc112-band9pro.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "扩大默认清理范围至 21 项：新增离线日志(/data/offlinelog)与 /tmp 临时文件清理，默认开启\n清理目录时自动跳过 .sock 套接字文件，避免误删运行中服务通信文件\n放宽应用缓存子目录匹配为名称包含 cache/tmp，提升手环 10 Pro 等固件缓存命中率\n诊断页支持 /data 与根目录 Top10 大项排行（每子项独立统计预算，不再漏掉后排大目录）"
+        },
         {
           "version": "1.0.7",
           "content": "新增原生应用/快应用逐包 cache 与 tmp 缓存清理（默认开启、只清缓存不动应用数据）；改用目录可开性递归避免子目录漏清；保留拆页修复根治9Pro/手环10黑屏。"
@@ -208,8 +227,7 @@
         "targets": [
           "xiaomi-band-9-pro-3.1.190"
         ]
-      },
-      "display_name": "小米手环 9 Pro"
+      }
     }
   },
   "ext": {
